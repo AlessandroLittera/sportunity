@@ -1,0 +1,1 @@
+<template><v-container><h1 class="text-h3 mb-6">Dettaglio Campo</h1><v-card><v-card-text class="text-center pa-12"><v-icon size="80" color="grey-lighten-1">mdi-map-marker</v-icon><p class="text-h6 text-grey mt-4">Vista Dettaglio Campo - In Sviluppo</p></v-card-text></v-card></v-container></template><script setup lang="ts"></script>
